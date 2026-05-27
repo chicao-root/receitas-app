@@ -1,0 +1,35 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+*.egg-info/
+dist/
+build/
+*.spec
+
+# Banco de dados (opcional — remova essa linha se quiser versionar o .db)
+receitas.db
+
+# Backups e PDFs gerados
+backups/
+pdfs/
+exports/
+
+# Ambiente virtual
+venv/
+.venv/
+env/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+
+# Sistema
+.DS_Store
+Thumbs.db
+
+# PyInstaller
+*.manifest
